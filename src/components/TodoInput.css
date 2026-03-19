@@ -1,0 +1,54 @@
+.inputAdd {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 3.9rem;
+  width: 100%;
+  position: fixed;
+  background-color: rgba(227, 227, 227, 0.952);
+  border-top: 2px solid rgba(227, 227, 227, 0.952);
+  border-bottom: 2px solid rgba(227, 227, 227, 0.952);
+}
+.inputAdd input {
+  width: 60%;
+  height: 3.5rem;
+  background-color: rgba(227, 227, 227, 0.952);
+  border: none;
+  display: flex;
+  justify-content: center;
+  outline: none;
+}
+.inputAdd button {
+  width: 43%;
+  height: 4.5rem;
+  background-color: rgb(106, 106, 206);
+  font-family: cursive;
+  font-size: 1.5rem;
+  color: white;
+  text-shadow: 2px 1px 3px black;
+  border: none;
+  border-top: 2px solid white;
+  border-bottom: 2px solid white;
+  border-left: 2px solid white;
+  box-shadow: 2px 2px 5px black;
+  padding: 4px;
+  border-radius: 45px 0px 0px 45px;
+  font-family: system-ui;
+  -webkit-border-radius: 45px 0px 0px 45px;
+  -moz-border-radius: 45px 0px 0px 45px;
+  -ms-border-radius: 45px 0px 0px 45px;
+  -o-border-radius: 45px 0px 0px 45px;
+}
+.inputAdd button:active {
+  background-color: rgba(107, 168, 180, 0.927);
+  box-shadow: none;
+}
+#inputField {
+  padding-left: 2rem;
+  font-size: 1.5rem;
+}
+@media (max-width: 768px) {
+  .inputAdd button {
+    font-size: 1.3rem;
+  }
+}
