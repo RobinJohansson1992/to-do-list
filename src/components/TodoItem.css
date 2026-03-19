@@ -1,0 +1,60 @@
+.todo-item {
+  display: flex;
+  flex-direction: row;
+  background-color: #c9c9c94c;
+  width: 100%;
+  height: 4em;
+  justify-content: space-around;
+  align-items: center;
+  border-top: 1px solid rgba(227, 227, 227, 0.952);
+  padding-bottom: 5px;
+  padding-top: 5px;
+}
+
+.buttonContainer {
+  display: flex;
+  justify-content: space-between;
+  width: 33%;
+}
+
+#title {
+  width: 66%;
+  margin-right: 1em;
+  margin-left: 1em;
+}
+
+#btnDone {
+  border: none;
+  background-color: rgb(201, 255, 213);
+  font-size: 1.6rem;
+  width: 6rem;
+  height: 4.6rem;
+  border: 2px solid rgb(17, 111, 4);
+  border-radius: 45px 0px 0px 45px;
+  -webkit-border-radius: 45px 0px 0px 45px;
+  -moz-border-radius: 45px 0px 0px 45px;
+  -ms-border-radius: 45px 0px 0px 45px;
+  -o-border-radius: 45px 0px 0px 45px;
+}
+#btnDone:active {
+  background-color: rgba(136, 173, 138, 0.833);
+  box-shadow: none;
+}
+#btnDelete {
+  border: none;
+  background-color: rgb(255, 255, 255);
+  font-size: 1.5rem;
+  width: 5.5rem;
+  border: 2px solid rgb(96, 96, 96);
+}
+#btnDelete:active {
+  background-color: rgba(89, 71, 71, 0.44);
+  box-shadow: none;
+}
+
+.todo-item.completed {
+  background-color: rgba(137, 255, 137, 0.436);
+}
+.todo-item p {
+  margin-left: 1em;
+}
