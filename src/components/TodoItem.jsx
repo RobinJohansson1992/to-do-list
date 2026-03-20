@@ -2,19 +2,16 @@ import "./TodoItem.css";
 
 function TodoItem({ todo, onTap, onDelete }) {
   return (
+    // if todo.completed = true, set className = "todo-item completed":
     <div className={`todo-item ${todo.completed ? "completed" : ""}`}>
-      <p>📌</p>
-      <p id="title">{todo.text}</p>
-
-      <div className="buttonContainer">
-        <button id="btnDone" onClick={() => onTap(todo.id)}>
+      <button id="btnDone" onClick={() => onTap(todo.id)}>
           ✔️
         </button>
+      <p id="title">{todo.text}</p>
 
         <button id="btnDelete" onClick={() => onDelete(todo.id)}>
           ❌
         </button>
-      </div>
     </div>
   );
 }
