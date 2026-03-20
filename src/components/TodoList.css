@@ -26,7 +26,8 @@ body {
   box-shadow: 7px 7px 10px rgba(0, 0, 0, 0.412);
   text-shadow: 1px 1px 1px rgb(0, 0, 0);
   backdrop-filter: blur(3px);
-  border: 2px solid rgba(204, 154, 255, 0.523);
+  border-top: 2px solid rgba(255, 255, 255, 0.523);
+  border-left: 2px solid rgba(255, 255, 255, 0.523);
   overflow: hidden;
   margin-top: 0.5rem;
   border-radius: 0.5rem;

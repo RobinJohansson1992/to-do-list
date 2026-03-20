@@ -7,7 +7,7 @@
   position: fixed;
   background-color: rgba(227, 227, 227, 0.952);
   border-top: 2px solid rgba(227, 227, 227, 0.952);
-  border-bottom: 2px solid rgba(227, 227, 227, 0.952);
+  border-bottom: 2px solid rgba(200, 200, 200, 0.952);
 }
 .inputAdd input {
   width: 60%;
@@ -19,18 +19,17 @@
   outline: none;
 }
 .inputAdd button {
-  width: 43%;
-  height: 4.5rem;
-  background-color: rgb(106, 106, 206);
+  width: 35%;
+  height: 5.2rem;
+  background-color: rgb(100, 151, 198);
   font-family: cursive;
-  font-size: 1.5rem;
-  color: white;
-  text-shadow: 2px 1px 3px black;
+  color: rgb(255, 255, 255);
+  text-shadow: 1px 2px 2px black;
   border: none;
-  border-top: 2px solid white;
-  border-bottom: 2px solid white;
-  border-left: 2px solid white;
-  box-shadow: 2px 2px 5px black;
+  border-top: 3px solid rgb(69, 80, 133);
+  border-bottom: 3px solid rgb(69, 80, 133);
+  border-left: 3px solid rgb(69, 80, 133);
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.553);
   padding: 4px;
   border-radius: 45px 0px 0px 45px;
   font-family: system-ui;
@@ -39,13 +38,23 @@
   -ms-border-radius: 45px 0px 0px 45px;
   -o-border-radius: 45px 0px 0px 45px;
 }
+#btnAdd {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+.inputAdd button:hover {
+  background-color: rgb(125, 175, 222);
+}
 .inputAdd button:active {
-  background-color: rgba(107, 168, 180, 0.927);
+  background-color: rgb(76, 118, 157);
   box-shadow: none;
 }
 #inputField {
   padding-left: 2rem;
   font-size: 1.5rem;
+}
+button {
+  font-size: 1.7rem;
 }
 @media (max-width: 768px) {
   .inputAdd button {
